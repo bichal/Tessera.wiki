@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Settings](Settings)
+- [Memory savings](Memory-savings)
+- [Requirements and files](Requirements-and-files)
+- [How it works](How-it-works)
+- [Developers](Developers)
